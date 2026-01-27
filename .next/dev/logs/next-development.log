@@ -1,0 +1,12 @@
+[00:00:02.705] Server  WARN     ⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+[00:00:02.849] Server  LOG      ✓ Ready in 2.5s
+[00:00:19.262] Server  LOG      ○ Compiling / ...
+[00:00:20.415] Server  LOG     
+
+[Clerk]: You are running in keyless mode.
+You can claim your keys by visiting https://dashboard.clerk.com/apps/claim?token=l3kt11kgwbel1r61lkx8yjgzuma0ts8kjov464gf&return_url=http%3A%2F%2F172.20.10.3%3A3000%2F
+
+[00:00:20.748] Server  WARN     ⚠ Cross origin request detected from 172.20.10.3 to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+[00:00:24.658] Browser WARN    Clerk: Clerk has been loaded with development keys. Development instances have strict usage limits and should not be used when deploying your application to production. Learn more: https://clerk.com/docs/deployments/overview
+[00:00:24.658] Browser LOG     Suffixed cookie failed due to Cannot read properties of undefined (reading 'digest') (secure-context: false, url: http://172.20.10.3:3000/)

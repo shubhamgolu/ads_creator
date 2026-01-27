@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 106, "column": 0}, "map": {"version":3,"sources":["file:///Users/shubhamdubey/Desktop/saas%20project/adsapp/adsapp/app/provider.tsx"],"sourcesContent":["\"use client\"\n\nimport { useUser } from '@clerk/nextjs';\nimport axios from 'axios';\nimport React, { useContext, useEffect, useState } from 'react'\n\n\nfunction Provider({\n    children,\n}: Readonly<{\n    children: React.ReactNode;\n}>) {\n\n    const { user } = useUser();\n    useEffect(() => {\n        user && createNewUser();\n    }, [user]);\n\n    const createNewUser = async () => {\n        const result = await axios.post('/api/user');\n    }\n\n    return (\n        <div>\n            {children}\n        </div>\n    )\n}\n\n\n\nexport default Provider\n\n"],"names":[],"mappings":";;;;;AAEA;AACA;AACA;AAJA;;;;;AAOA,SAAS,SAAS,EACd,QAAQ,EAGV;IAEE,MAAM,EAAE,IAAI,EAAE,GAAG,IAAA,kLAAO;IACxB,IAAA,kNAAS,EAAC;QACN,QAAQ;IACZ,GAAG;QAAC;KAAK;IAET,MAAM,gBAAgB;QAClB,MAAM,SAAS,MAAM,gJAAK,CAAC,IAAI,CAAC;IACpC;IAEA,qBACI,8OAAC;kBACI;;;;;;AAGb;uCAIe"}}]
+}

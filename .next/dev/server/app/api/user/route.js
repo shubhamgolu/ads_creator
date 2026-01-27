@@ -1,0 +1,12 @@
+var R=require("../../../chunks/[turbopack]_runtime.js")("server/app/api/user/route.js")
+R.c("server/chunks/node_modules_d6ee8716._.js")
+R.c("server/chunks/node_modules_next_f107550d._.js")
+R.c("server/chunks/node_modules_drizzle-orm_c473fa48._.js")
+R.c("server/chunks/node_modules_@neondatabase_serverless_index_mjs_2c73916b._.js")
+R.c("server/chunks/node_modules_@clerk_backend_dist_a95f4f32._.js")
+R.c("server/chunks/node_modules_@clerk_nextjs_dist_esm_b0ef4d74._.js")
+R.c("server/chunks/node_modules_0f093c3c._.js")
+R.c("server/chunks/[root-of-the-server]__f3daba36._.js")
+R.c("server/chunks/_next-internal_server_app_api_user_route_actions_c34359a8.js")
+R.m("[project]/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/app/api/user/route.tsx [app-route] (ecmascript)\" } [app-route] (ecmascript)")
+module.exports=R.m("[project]/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/app/api/user/route.tsx [app-route] (ecmascript)\" } [app-route] (ecmascript)").exports
